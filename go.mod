@@ -1,6 +1,6 @@
 module github.com/containers/selinuxd
 
-go 1.25.14
+go 1.26.0
 
 require (
 	github.com/cenkalti/backoff/v4 v4.3.0
@@ -14,7 +14,7 @@ require (
 	github.com/onsi/gomega v1.43.1
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 	go.uber.org/zap v1.28.0
 )
 
