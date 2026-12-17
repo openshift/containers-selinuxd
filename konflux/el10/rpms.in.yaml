@@ -4,11 +4,14 @@ contentOrigin:
 
 packages:
   - container-selinux
-  - go-toolset
+  # same Go as the Security Profiles Operator and Compliance Operator builds
+  - go-toolset-1.26.10
   - make
   - findutils
   - git-core
   - policycoreutils
+  # selinux-policy needs it when rpm-libs is installed, as in ubi10-minimal
+  - rpm-plugin-selinux
 
 arches:
   - x86_64
