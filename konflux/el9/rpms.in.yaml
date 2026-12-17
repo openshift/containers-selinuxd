@@ -4,7 +4,8 @@ contentOrigin:
 
 packages:
   - container-selinux
-  - go-toolset
+  # same Go as the Security Profiles Operator and Compliance Operator builds
+  - go-toolset-1.26.10
   - make
   - findutils
   - git-core
