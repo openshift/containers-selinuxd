@@ -17,7 +17,7 @@ RUN if [ ! -e /usr/bin/dnf ]; then ln -s /usr/bin/microdnf /usr/bin/dnf; fi && \
 
 RUN SEMODULE_BACKEND=policycoreutils make
 
-FROM registry.redhat.io/ubi9/ubi-minimal:latest
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc:latest
 
 USER root
 
@@ -45,5 +45,9 @@ LABEL \
 RUN mkdir -p /usr/share/selinuxd/templates
 COPY --from=builder /usr/share/udica/templates/* /usr/share/selinuxd/templates/
 COPY --from=builder /go/src/github.com/openshift/selinuxd/bin/selinuxdctl /usr/bin/
+
+# Fail the build if the image loses the DEFAULT:PQ crypto policy of its base
+RUN grep -qx 'DEFAULT:PQ' /etc/crypto-policies/state/current || \
+    { echo "crypto policy is $(cat /etc/crypto-policies/state/current), want DEFAULT:PQ" >&2; exit 1; }
 
 ENTRYPOINT ["/usr/bin/selinuxdctl"]
