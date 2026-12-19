@@ -4,76 +4,76 @@ lockfileVendor: redhat
 arches:
 - arch: ppc64le
   packages:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/c/container-selinux-2.229.0-3.module+el8.10.0+24790+ef71b018.noarch.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/c/container-selinux-2.229.0-3.module+el8.10.0+25312+b2692277.noarch.rpm
     repoid: rhel-8-for-ppc64le-appstream-rpms
     size: 71475
-    checksum: sha256:0754bc8d5a8720514714c99d3b448ddf769298a31f7641ea886dbb76289599c1
+    checksum: sha256:e99e649d8a7a6da0ab7ac269c32c2c8615a348d8575b407c9f94d2410f1a380c
     name: container-selinux
-    evr: 2:2.229.0-3.module+el8.10.0+24790+ef71b018
-    sourcerpm: container-selinux-2.229.0-3.module+el8.10.0+24790+ef71b018.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/c/cpp-8.5.0-28.el8_10.ppc64le.rpm
+    evr: 2:2.229.0-3.module+el8.10.0+25312+b2692277
+    sourcerpm: container-selinux-2.229.0-3.module+el8.10.0+25312+b2692277.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/c/cpp-8.5.0-31.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-appstream-rpms
-    size: 11328752
-    checksum: sha256:e5a783ff9a1f88015a43b67368314c5890a8c4e123ed093783d5b3e6e6e5115e
+    size: 11326836
+    checksum: sha256:87a1b16a240c97a43b56409db9dbea5dc7f2b86336f2ab6cadfac8c86eb29c11
     name: cpp
-    evr: 8.5.0-28.el8_10
-    sourcerpm: gcc-8.5.0-28.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/d/delve-1.26.1-1.module+el8.10.0+24516+40554724.ppc64le.rpm
+    evr: 8.5.0-31.el8_10
+    sourcerpm: gcc-8.5.0-31.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/d/delve-1.27.2-1.module+el8.10.0+25591+db9aa48d.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-appstream-rpms
-    size: 4816902
-    checksum: sha256:e65b1d30816afdbf84ed6498c1f079a0ec0a00c2e52f6b3b653230d6e50a7eb2
+    size: 4987230
+    checksum: sha256:5653a42779ef66f10ada04d757d76220a8aea8d317f6f06d86ac15dc41d2057e
     name: delve
-    evr: 1.26.1-1.module+el8.10.0+24516+40554724
-    sourcerpm: delve-1.26.1-1.module+el8.10.0+24516+40554724.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/gcc-8.5.0-28.el8_10.ppc64le.rpm
+    evr: 1.27.2-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: delve-1.27.2-1.module+el8.10.0+25591+db9aa48d.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/gcc-8.5.0-31.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-appstream-rpms
-    size: 22317080
-    checksum: sha256:06f504bc23c5b26fbbffb1ff7c48e13ba9170d39336794ca5558188b3b4b1944
+    size: 22312064
+    checksum: sha256:b2b1d9ccc83eb95ebae6deb3a967700bc402df8e5afa1b230a1aafac0ceca409
     name: gcc
-    evr: 8.5.0-28.el8_10
-    sourcerpm: gcc-8.5.0-28.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/git-core-2.43.7-1.el8_10.ppc64le.rpm
+    evr: 8.5.0-31.el8_10
+    sourcerpm: gcc-8.5.0-31.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/git-core-2.43.7-2.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-appstream-rpms
-    size: 13149784
-    checksum: sha256:2b64e0733bb2e2098121db7b1d6f2f86f8053261f4e0cd40e977f64a0c49fb91
+    size: 13150828
+    checksum: sha256:bfc4664221170d7b3e29c70828d77e8ca0c9c6bf96d42e21faec59198c135acc
     name: git-core
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/go-toolset-1.26.7-1.module+el8.10.0+24751+b3673b3e.ppc64le.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/go-toolset-1.27.5-1.module+el8.10.0+25591+db9aa48d.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-appstream-rpms
-    size: 34470
-    checksum: sha256:d13088f3d8d520f6ad635f3f2cbbd3f88c8061a5f9f2b4ee02fccbcb25278852
+    size: 34890
+    checksum: sha256:013180693b9528b33ee821f7757f7c64d6aa03880a0a10b7d73897f3c58de15c
     name: go-toolset
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
-    sourcerpm: golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.ppc64le.rpm
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-appstream-rpms
-    size: 1598958
-    checksum: sha256:9f776ca1e982c92fa9d4fcbedc2dac71bb5c215b6ec8e19ad60a6cad874b227b
+    size: 1611306
+    checksum: sha256:a6ec7fb16cf95667d3846944084be2bab889d3420c4ac88b9b9ca2adfec05d4e
     name: golang
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
-    sourcerpm: golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/golang-bin-1.26.7-1.module+el8.10.0+24751+b3673b3e.ppc64le.rpm
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/golang-bin-1.27.5-1.module+el8.10.0+25591+db9aa48d.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-appstream-rpms
-    size: 46170854
-    checksum: sha256:1756a3ee7298ab76e5a5cca9ca4228cacdf4077700651fe01e71f761b2bb322d
+    size: 51766486
+    checksum: sha256:3c1a04bc21c8bf910dd87891a34e1e5dc099faefcb69e37fe0fc6701d04eaf4e
     name: golang-bin
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
-    sourcerpm: golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/golang-race-1.26.7-1.module+el8.10.0+24751+b3673b3e.ppc64le.rpm
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/golang-race-1.27.5-1.module+el8.10.0+25591+db9aa48d.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-appstream-rpms
-    size: 693786
-    checksum: sha256:0fe5b3780eff40e0fe9705a64766c1ce5dc4a48e01787f29bb3ecb6b4ebb831c
+    size: 692710
+    checksum: sha256:45fa8428f2561c2d21718483a000dd1dcde52de228f00c2da3fa399187c104b5
     name: golang-race
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
-    sourcerpm: golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/golang-src-1.26.7-1.module+el8.10.0+24751+b3673b3e.noarch.rpm
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/g/golang-src-1.27.5-1.module+el8.10.0+25591+db9aa48d.noarch.rpm
     repoid: rhel-8-for-ppc64le-appstream-rpms
-    size: 12834758
-    checksum: sha256:a2ce940a9a129502c824e33cd9e67e2b5c0551fe38dbdd40d1acb3019f32a1e1
+    size: 13659802
+    checksum: sha256:f0b4e8a3873c4fd38ec8e92f6828ae494cab9e59874fb6dac148c8f0fc1c4744
     name: golang-src
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
-    sourcerpm: golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/Packages/i/isl-0.16.1-6.el8.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-appstream-rpms
     size: 1212912
@@ -116,13 +116,13 @@ arches:
     name: diffutils
     evr: 3.6-6.el8
     sourcerpm: diffutils-3.6-6.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/e/expat-2.5.0-2.el8_10.2.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/e/expat-2.5.0-12.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 137468
-    checksum: sha256:f5134f3da4e3268d17f92bf72e0a3b63fa9f9c7e1230fd4b6e52f2e2409ec306
+    size: 141292
+    checksum: sha256:99fb691b6c9d65a824b01437ed5740118734547f202842e0a46b7ea9efaa866b
     name: expat
-    evr: 2.5.0-2.el8_10.2
-    sourcerpm: expat-2.5.0-2.el8_10.2.src.rpm
+    evr: 2.5.0-12.el8_10
+    sourcerpm: expat-2.5.0-12.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/f/findutils-4.6.0-24.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
     size: 553836
@@ -130,20 +130,20 @@ arches:
     name: findutils
     evr: 1:4.6.0-24.el8_10
     sourcerpm: findutils-4.6.0-24.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/g/glibc-devel-2.28-251.el8_10.40.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/g/glibc-devel-2.28-251.el8_10.55.1.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 110424
-    checksum: sha256:f5b93c7bc97b5d67922684b9c94e2b7d0ab9e64a2fc52afbf58e12d1029b9a7d
+    size: 98948
+    checksum: sha256:dd1c911f4034920831da02e989475327b2fa0a9b5af312ed6f1b213647dbaf46
     name: glibc-devel
-    evr: 2.28-251.el8_10.40
-    sourcerpm: glibc-2.28-251.el8_10.40.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/g/glibc-headers-2.28-251.el8_10.40.ppc64le.rpm
+    evr: 2.28-251.el8_10.55.1
+    sourcerpm: glibc-2.28-251.el8_10.55.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/g/glibc-headers-2.28-251.el8_10.55.1.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 506084
-    checksum: sha256:9eac96b4b5c1763a93655a66356e9a3912ac35cad6c798f1a2b906ce8b91b2b9
+    size: 508432
+    checksum: sha256:066b1ca521fa9ac66f6f91e3942826158fc9ee80e67ed4bd12af832b94b10c4e
     name: glibc-headers
-    evr: 2.28-251.el8_10.40
-    sourcerpm: glibc-2.28-251.el8_10.40.src.rpm
+    evr: 2.28-251.el8_10.55.1
+    sourcerpm: glibc-2.28-251.el8_10.55.1.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/g/gzip-1.9-15.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
     size: 173184
@@ -151,13 +151,13 @@ arches:
     name: gzip
     evr: 1.9-15.el8_10
     sourcerpm: gzip-1.9-15.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/k/kernel-headers-4.18.0-553.168.1.el8_10.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/k/kernel-headers-4.18.0-553.200.1.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 12546244
-    checksum: sha256:dc2f8ff2df005ef360cd21ff5a9a0764a14a4671d0dacf8df338d29ea44b0ce4
+    size: 12620628
+    checksum: sha256:d5e17b9c2be13321e814ae22c08953d85bb99e9a90ebfcbd5943d838c6d7084b
     name: kernel-headers
-    evr: 4.18.0-553.168.1.el8_10
-    sourcerpm: kernel-4.18.0-553.168.1.el8_10.src.rpm
+    evr: 4.18.0-553.200.1.el8_10
+    sourcerpm: kernel-4.18.0-553.200.1.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/k/keyutils-libs-devel-1.5.10-9.el8.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
     size: 49200
@@ -165,13 +165,13 @@ arches:
     name: keyutils-libs-devel
     evr: 1.5.10-9.el8
     sourcerpm: keyutils-1.5.10-9.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/k/krb5-devel-1.18.2-34.el8_10.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/k/krb5-devel-1.18.2-34.el8_10.1.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 577460
-    checksum: sha256:58b3b79c4cb595ba1de6b021c22dd58fbab633c8b79a6a6e698b7924badde9ff
+    size: 581204
+    checksum: sha256:5d3296acc0cd50ab221fb6a7749e59522d745cdda42e7cb1c45f6fa0ef2a8a30
     name: krb5-devel
-    evr: 1.18.2-34.el8_10
-    sourcerpm: krb5-1.18.2-34.el8_10.src.rpm
+    evr: 1.18.2-34.el8_10.1
+    sourcerpm: krb5-1.18.2-34.el8_10.1.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/less-530-3.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
     size: 178908
@@ -179,20 +179,20 @@ arches:
     name: less
     evr: 530-3.el8_10
     sourcerpm: less-530-3.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libasan-8.5.0-28.el8_10.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libasan-8.5.0-31.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 450744
-    checksum: sha256:e093d609a7621d6a24735c79560df328aaeb9ca2fcc170138c8af4dacfe5a9f8
+    size: 449940
+    checksum: sha256:5246173747689734592fc96fa2b31a21175171ba1d41f03f13ebd4f4780a7b4d
     name: libasan
-    evr: 8.5.0-28.el8_10
-    sourcerpm: gcc-8.5.0-28.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libatomic-8.5.0-28.el8_10.ppc64le.rpm
+    evr: 8.5.0-31.el8_10
+    sourcerpm: gcc-8.5.0-31.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libatomic-8.5.0-31.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 27268
-    checksum: sha256:eca604e58a9d26bd2574ede59b4f6df9c102bad2b9f8277d9ef66b09ec3a5f7e
+    size: 26660
+    checksum: sha256:fe1350d09758be9e7a90e436f9deb6a161e51ab7c561b243834a02318b61b42d
     name: libatomic
-    evr: 8.5.0-28.el8_10
-    sourcerpm: gcc-8.5.0-28.el8_10.src.rpm
+    evr: 8.5.0-31.el8_10
+    sourcerpm: gcc-8.5.0-31.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libcom_err-devel-1.45.6-7.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
     size: 38764
@@ -207,27 +207,27 @@ arches:
     name: libedit
     evr: 3.1-23.20170329cvs.el8
     sourcerpm: libedit-3.1-23.20170329cvs.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libfdisk-2.32.1-48.el8_10.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libfdisk-2.32.1-50.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 276132
-    checksum: sha256:4403752475cb3641193b4edb130a98436bb184eaa46820645baefd61c4bc5c47
+    size: 277252
+    checksum: sha256:6cbc14dfbb7afb03b5bb15158f1e7e7f653e0d9b7cf4caeb6ded622021a39e5e
     name: libfdisk
-    evr: 2.32.1-48.el8_10
-    sourcerpm: util-linux-2.32.1-48.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libgomp-8.5.0-28.el8_10.ppc64le.rpm
+    evr: 2.32.1-50.el8_10
+    sourcerpm: util-linux-2.32.1-50.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libgomp-8.5.0-31.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 219356
-    checksum: sha256:f39bd24457f4bfe7fbee225a0c0dd6cc79b292160114abce74e56cb59881151a
+    size: 218472
+    checksum: sha256:54bdd98b3b49625161c278dabf40e907e14d3b7a9a2470f1344da4d2b84c9d15
     name: libgomp
-    evr: 8.5.0-28.el8_10
-    sourcerpm: gcc-8.5.0-28.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libkadm5-1.18.2-34.el8_10.ppc64le.rpm
+    evr: 8.5.0-31.el8_10
+    sourcerpm: gcc-8.5.0-31.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libkadm5-1.18.2-34.el8_10.1.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 197576
-    checksum: sha256:088c39e0ebc1abc11b5ce44e5dae9c3fc633d39e5a9db68f9c76c66dfad60cd5
+    size: 201312
+    checksum: sha256:7f1a51125cb2c6e00837237c68705813dc48b4fdcc38baf20828291b4c572ccd
     name: libkadm5
-    evr: 1.18.2-34.el8_10
-    sourcerpm: krb5-1.18.2-34.el8_10.src.rpm
+    evr: 1.18.2-34.el8_10.1
+    sourcerpm: krb5-1.18.2-34.el8_10.1.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libnsl2-1.2.0-2.20180605git4a062cf.el8.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
     size: 64520
@@ -291,13 +291,13 @@ arches:
     name: libtirpc
     evr: 1.1.4-12.el8_10
     sourcerpm: libtirpc-1.1.4-12.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libubsan-8.5.0-28.el8_10.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libubsan-8.5.0-31.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 170360
-    checksum: sha256:06eb9edc75c0818f6444586af2ccb6771bfe124be5fefb5ec19409f4e5667aae
+    size: 169500
+    checksum: sha256:1ade6232c6ac9b98c5182972a9885f099e3e0b4a2a8d12322e553a4c059dc37d
     name: libubsan
-    evr: 8.5.0-28.el8_10
-    sourcerpm: gcc-8.5.0-28.el8_10.src.rpm
+    evr: 8.5.0-31.el8_10
+    sourcerpm: gcc-8.5.0-31.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/l/libutempter-1.1.6-14.el8.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
     size: 33008
@@ -326,27 +326,27 @@ arches:
     name: make
     evr: 1:4.2.1-11.el8
     sourcerpm: make-4.2.1-11.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/o/openssh-8.0p1-33.el8_10.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/o/openssh-8.0p1-35.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 538772
-    checksum: sha256:48cfd15feed7559d1a92e091714314121e6df2775f2209b755fe5ce5d7919c1b
+    size: 540484
+    checksum: sha256:41835e7a3a8d41877657d79affdce0e21774699f740cb73ad8802f97afbd5231
     name: openssh
-    evr: 8.0p1-33.el8_10
-    sourcerpm: openssh-8.0p1-33.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/o/openssh-clients-8.0p1-33.el8_10.ppc64le.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/o/openssh-clients-8.0p1-35.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 708956
-    checksum: sha256:e009e027ccfccf5e8497605970c4d84b34541fd37dfab25a130a74c06be19dc4
+    size: 710768
+    checksum: sha256:a93f1d15c64922264a504ffc7f0f0bb80f6d2fd3046d7d44d24cf56d23b637c3
     name: openssh-clients
-    evr: 8.0p1-33.el8_10
-    sourcerpm: openssh-8.0p1-33.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/o/openssl-devel-1.1.1k-17.el8_6.ppc64le.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/o/openssl-devel-1.1.1k-19.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 2438652
-    checksum: sha256:8cad18df13164fd8b1e1405667c31bc369b1e437cd885e40572c9e3b3e740fc3
+    size: 2439120
+    checksum: sha256:3f3f6d8181b2c9ff05d98cae5612fd2be5c3c8d68b53cdeba1db64a0bae750af
     name: openssl-devel
-    evr: 1:1.1.1k-17.el8_6
-    sourcerpm: openssl-1.1.1k-17.el8_6.src.rpm
+    evr: 1:1.1.1k-19.el8_10
+    sourcerpm: openssl-1.1.1k-19.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/p/pam-1.3.1-40.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
     size: 814252
@@ -354,27 +354,27 @@ arches:
     name: pam
     evr: 1.3.1-40.el8_10
     sourcerpm: pam-1.3.1-40.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/p/pcre2-devel-10.32-3.el8_6.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/p/pcre2-devel-10.32-4.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 619360
-    checksum: sha256:536b5b685cc842fcb084c5479f19f95c29bd2ad9edf88723601cfe9c311005c0
+    size: 618492
+    checksum: sha256:c8fcc508720a548da078c60e6dacf5113223c2912a2e2dc22fbc68d5a30e3738
     name: pcre2-devel
-    evr: 10.32-3.el8_6
-    sourcerpm: pcre2-10.32-3.el8_6.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/p/pcre2-utf16-10.32-3.el8_6.ppc64le.rpm
+    evr: 10.32-4.el8_10
+    sourcerpm: pcre2-10.32-4.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/p/pcre2-utf16-10.32-4.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 224844
-    checksum: sha256:953f9ecc8ec49332880c8bc86cb985a604bcff533928600e8e998aa851ee6e28
+    size: 224392
+    checksum: sha256:5bec8164df9e71b0231114fabec24140ca72443c3764c3f57ad1cf34021458a3
     name: pcre2-utf16
-    evr: 10.32-3.el8_6
-    sourcerpm: pcre2-10.32-3.el8_6.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/p/pcre2-utf32-10.32-3.el8_6.ppc64le.rpm
+    evr: 10.32-4.el8_10
+    sourcerpm: pcre2-10.32-4.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/p/pcre2-utf32-10.32-4.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 218320
-    checksum: sha256:64ac0bc3cbde1e11bd245b457308d654de5f7d50e4caebe335bf17c4d7399190
+    size: 217072
+    checksum: sha256:9a65b4bc7a220388373d240c6115fe28874875e5d0783611a697ed796cabdc50
     name: pcre2-utf32
-    evr: 10.32-3.el8_6
-    sourcerpm: pcre2-10.32-3.el8_6.src.rpm
+    evr: 10.32-4.el8_10
+    sourcerpm: pcre2-10.32-4.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/p/pkgconf-1.4.2-1.el8.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
     size: 39616
@@ -403,13 +403,13 @@ arches:
     name: policycoreutils
     evr: 2.9-26.el8_10
     sourcerpm: policycoreutils-2.9-26.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/r/rpm-plugin-selinux-4.14.3-32.el8_10.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/r/rpm-plugin-selinux-4.14.3-36.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 80720
-    checksum: sha256:f0347e62e7830da4339a138a7208b67af5bd8f219b7e64c4a3c70bf50ca5461f
+    size: 80132
+    checksum: sha256:9637e38695dc6dc9f889112a84eac583ce7966efb22c261ee054f033f94e3b4d
     name: rpm-plugin-selinux
-    evr: 4.14.3-32.el8_10
-    sourcerpm: rpm-4.14.3-32.el8_10.src.rpm
+    evr: 4.14.3-36.el8_10
+    sourcerpm: rpm-4.14.3-36.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/s/selinux-policy-3.14.3-139.el8_10.2.noarch.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
     size: 684816
@@ -431,13 +431,13 @@ arches:
     name: shadow-utils
     evr: 2:4.6-23.el8_10
     sourcerpm: shadow-utils-4.6-23.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/u/util-linux-2.32.1-48.el8_10.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/u/util-linux-2.32.1-50.el8_10.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
-    size: 2701164
-    checksum: sha256:53a056e9e249281bef1227be4150f5d92d6fcf7efa5b347ed200d7b1d995e823
+    size: 2708584
+    checksum: sha256:16157bf887be4c0363019f751ef34ceeeea12e436b78c361d3327bb82f53c609
     name: util-linux
-    evr: 2.32.1-48.el8_10
-    sourcerpm: util-linux-2.32.1-48.el8_10.src.rpm
+    evr: 2.32.1-50.el8_10
+    sourcerpm: util-linux-2.32.1-50.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/os/Packages/z/zlib-devel-1.2.11-25.el8.ppc64le.rpm
     repoid: rhel-8-for-ppc64le-baseos-rpms
     size: 59972
@@ -446,30 +446,30 @@ arches:
     evr: 1.2.11-25.el8
     sourcerpm: zlib-1.2.11-25.el8.src.rpm
   source:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/source/SRPMS/Packages/c/container-selinux-2.229.0-3.module+el8.10.0+24790+ef71b018.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/source/SRPMS/Packages/c/container-selinux-2.229.0-3.module+el8.10.0+25312+b2692277.src.rpm
     repoid: rhel-8-for-ppc64le-appstream-source-rpms
-    size: 68499
-    checksum: sha256:f01c9c9797f71f9030ef17b04d34967027cf8c9fe3db59a5effcef8ebb226159
+    size: 68504
+    checksum: sha256:717252688ca0ef996386382e2a68c69b4fa7437034d8ac21b448d2f5488eb376
     name: container-selinux
-    evr: 2:2.229.0-3.module+el8.10.0+24790+ef71b018
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/source/SRPMS/Packages/d/delve-1.26.1-1.module+el8.10.0+24516+40554724.src.rpm
+    evr: 2:2.229.0-3.module+el8.10.0+25312+b2692277
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/source/SRPMS/Packages/d/delve-1.27.2-1.module+el8.10.0+25591+db9aa48d.src.rpm
     repoid: rhel-8-for-ppc64le-appstream-source-rpms
-    size: 9533776
-    checksum: sha256:50a19476849aa687d946f7f9f8f6610cdad6881beaabd2aea685b31c301b14dd
+    size: 9557217
+    checksum: sha256:ee0480f8cfa95130d316cffd0310504d78325843301967f774c6b1b5b306f65f
     name: delve
-    evr: 1.26.1-1.module+el8.10.0+24516+40554724
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/source/SRPMS/Packages/g/git-2.43.7-1.el8_10.src.rpm
+    evr: 1.27.2-1.module+el8.10.0+25591+db9aa48d
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/source/SRPMS/Packages/g/git-2.43.7-2.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-appstream-source-rpms
-    size: 7499245
-    checksum: sha256:8fe83f047e58c61e0e1bc807de211bbd62e24f5023cc6a0c63b01dca8b904bfe
+    size: 7511890
+    checksum: sha256:0b9d8a3b7dd7d9f54356c0854ada640021273c1d89ca4d4780154246f0b9f7e8
     name: git
-    evr: 2.43.7-1.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/source/SRPMS/Packages/g/golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
+    evr: 2.43.7-2.el8_10
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/source/SRPMS/Packages/g/golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
     repoid: rhel-8-for-ppc64le-appstream-source-rpms
-    size: 36552656
-    checksum: sha256:6855bba63a52ca6ad66426984ef193586d61dff67239824015ef8e7939af7569
+    size: 37668046
+    checksum: sha256:c180810d09906d23d244c2ba16fdf03102566ca488049e26c6dfd88dab1d3ca4
     name: golang
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/source/SRPMS/Packages/i/isl-0.16.1-6.el8.src.rpm
     repoid: rhel-8-for-ppc64le-appstream-source-rpms
     size: 2707870
@@ -506,54 +506,54 @@ arches:
     checksum: sha256:7adebb4cf95886f8dc9cdfa518378ba4609a2f9800782b8330ca5ddf4409d3bf
     name: e2fsprogs
     evr: 1.45.6-7.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/e/expat-2.5.0-2.el8_10.2.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/e/expat-2.5.0-12.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
-    size: 8405591
-    checksum: sha256:6106289da428ef730782c5a7c554b712190fee0c7300e2217d4b7f633dc01ea3
+    size: 8436875
+    checksum: sha256:1be0bd12487530f614bae1fcc80c9f520ee478a741e3f4cc01c8d1044232ad4b
     name: expat
-    evr: 2.5.0-2.el8_10.2
+    evr: 2.5.0-12.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/f/findutils-4.6.0-24.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
     size: 3832656
     checksum: sha256:4ee9287c4f007ef160f3e2f61ddd3d6ff75dfa82ab99ba27f5c6ca673d97d529
     name: findutils
     evr: 1:4.6.0-24.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/g/gcc-8.5.0-28.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/g/gcc-8.5.0-31.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
-    size: 65716029
-    checksum: sha256:1e81087ab2f1f3435e106d747529d2a178e33a285722662fa89c56a37f471489
+    size: 65726386
+    checksum: sha256:e029c71f5313dff3d7e310c0c0c2dd3207850fa8d3b95f19974e98db2056d6d0
     name: gcc
-    evr: 8.5.0-28.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/g/glibc-2.28-251.el8_10.40.src.rpm
+    evr: 8.5.0-31.el8_10
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/g/glibc-2.28-251.el8_10.55.1.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
-    size: 18606300
-    checksum: sha256:2ee88a75258a091820490a31ab9b2a706098dcb44a606b709bcaba6bc71da250
+    size: 18702596
+    checksum: sha256:3a0744697e739356d5cf5c4f15f0be87a6c9a4799b025266828bff2a24e45079
     name: glibc
-    evr: 2.28-251.el8_10.40
+    evr: 2.28-251.el8_10.55.1
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/g/gzip-1.9-15.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
     size: 823290
     checksum: sha256:bdedfe9847d7f7b7f4257eec5bd06431aabe46c8754c45ffaef01a8118f50d0f
     name: gzip
     evr: 1.9-15.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/k/kernel-4.18.0-553.168.1.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/k/kernel-4.18.0-553.200.1.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
-    size: 138891071
-    checksum: sha256:cbde4dac57ef24a5d70359e6f86d8c539e49631d76bad3b8daf9d64cf36f380f
+    size: 139023801
+    checksum: sha256:3c1a82f3d720bc5f1548eaa66b2bcd4d19dcaf2d896dc9875dcc43b654cea214
     name: kernel
-    evr: 4.18.0-553.168.1.el8_10
+    evr: 4.18.0-553.200.1.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/k/keyutils-1.5.10-9.el8.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
     size: 103686
     checksum: sha256:8b3c331a0500880d8cd6e5ccdcb7e6600e5be5fbfe4a7a203b4acc0dbe09a562
     name: keyutils
     evr: 1.5.10-9.el8
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/k/krb5-1.18.2-34.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/k/krb5-1.18.2-34.el8_10.1.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
-    size: 10405584
-    checksum: sha256:cc9462f847f21a7a8081cbb743031b43654fea48e3c8c2872b1e720256f3db95
+    size: 10490724
+    checksum: sha256:a268c5950fb943d937d7b95ef0388e4ef854f869d727d8facf889f7d745bc9a9
     name: krb5
-    evr: 1.18.2-34.el8_10
+    evr: 1.18.2-34.el8_10.1
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/l/less-530-3.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
     size: 381600
@@ -632,30 +632,30 @@ arches:
     checksum: sha256:19a4dbbf35f5ea28cfc2fd3f43ab01093f456804d1f94364121c025155f01112
     name: make
     evr: 1:4.2.1-11.el8
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/o/openssh-8.0p1-33.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/o/openssh-8.0p1-35.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
-    size: 3043851
-    checksum: sha256:eaab1b258dd5874358f139fcafe0db58f7f1c368c285761117f8044e67d362e1
+    size: 3053291
+    checksum: sha256:63f1c5496a8214e758983a331c86e9a7b9b61ab662ec313a363ee6f96df816e9
     name: openssh
-    evr: 8.0p1-33.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/o/openssl-1.1.1k-17.el8_6.src.rpm
+    evr: 8.0p1-35.el8_10
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/o/openssl-1.1.1k-19.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
-    size: 7754886
-    checksum: sha256:a7c7c944978492dd300bf769d4d46499f0fe56eb3388c13b2b6e63615d406bca
+    size: 7771841
+    checksum: sha256:cdd55eb980ce6de823d496965ef54429fec3236ea79ccf403803b7ebb12b6fc3
     name: openssl
-    evr: 1:1.1.1k-17.el8_6
+    evr: 1:1.1.1k-19.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/p/pam-1.3.1-40.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
     size: 1188367
     checksum: sha256:12014df1a87e880181ef41789e041bdd398fc00b1a4d8de3ce713297ab189355
     name: pam
     evr: 1.3.1-40.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/p/pcre2-10.32-3.el8_6.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/p/pcre2-10.32-4.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
-    size: 1671843
-    checksum: sha256:bd60f4e4bf7bbadef2ff329112b5267da38a271af3c88fe53c57499c402c6670
+    size: 1676118
+    checksum: sha256:3648b77dcf08f741bb74d73caf7126e47748e33d21a5b8053592fc07a2618cf2
     name: pcre2
-    evr: 10.32-3.el8_6
+    evr: 10.32-4.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/p/pkgconf-1.4.2-1.el8.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
     size: 300577
@@ -668,12 +668,12 @@ arches:
     checksum: sha256:c3fa01ec896e6e30d1a27244a0c0dfab3ea733cfc2c519698899cf1c0dfda03f
     name: policycoreutils
     evr: 2.9-26.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/r/rpm-4.14.3-32.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/r/rpm-4.14.3-36.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
-    size: 5269921
-    checksum: sha256:b43436849f8b9fa3dfe8e42e87e814906f0cae191f9d159ea24ec9732d379d58
+    size: 5286201
+    checksum: sha256:18cb55260b6d5c2ca12f1033a9ca6a75bdb74e75a4c19b66a873aa06ac667add
     name: rpm
-    evr: 4.14.3-32.el8_10
+    evr: 4.14.3-36.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/s/selinux-policy-3.14.3-139.el8_10.2.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
     size: 1934514
@@ -686,12 +686,12 @@ arches:
     checksum: sha256:1f73218c7981d0fe5008adfb4b8460626ba2dfe43c4075f50045c48f8d9e30cd
     name: shadow-utils
     evr: 2:4.6-23.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/u/util-linux-2.32.1-48.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/u/util-linux-2.32.1-50.el8_10.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
-    size: 4820524
-    checksum: sha256:c3ef99808b2afcaf8a5cf2dfef379980779bc1bee42688006fa22b5806b3471d
+    size: 4837835
+    checksum: sha256:98a6ca05944c3c98573b644a6a14edaac4c677ed55f4cc5fbaeb28bd031bdd89
     name: util-linux
-    evr: 2.32.1-48.el8_10
+    evr: 2.32.1-50.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/baseos/source/SRPMS/Packages/z/zlib-1.2.11-25.el8.src.rpm
     repoid: rhel-8-for-ppc64le-baseos-source-rpms
     size: 565905
@@ -699,82 +699,82 @@ arches:
     name: zlib
     evr: 1.2.11-25.el8
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/repodata/303fae0f4538c04c9755bc6a335ecd680d011ab38818159f86826ea8d4aee184-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/ppc64le/appstream/os/repodata/c4d01662742c6a9ff380e13f3dbed74b4e0c2d908580a9ed1f6dad489e37bb00-modules.yaml.gz
     repoid: rhel-8-for-ppc64le-appstream-rpms
-    size: 835671
-    checksum: sha256:303fae0f4538c04c9755bc6a335ecd680d011ab38818159f86826ea8d4aee184
+    size: 885747
+    checksum: sha256:c4d01662742c6a9ff380e13f3dbed74b4e0c2d908580a9ed1f6dad489e37bb00
 - arch: x86_64
   packages:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/c/container-selinux-2.229.0-3.module+el8.10.0+24790+ef71b018.noarch.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/c/container-selinux-2.229.0-3.module+el8.10.0+25312+b2692277.noarch.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
     size: 71475
-    checksum: sha256:0754bc8d5a8720514714c99d3b448ddf769298a31f7641ea886dbb76289599c1
+    checksum: sha256:e99e649d8a7a6da0ab7ac269c32c2c8615a348d8575b407c9f94d2410f1a380c
     name: container-selinux
-    evr: 2:2.229.0-3.module+el8.10.0+24790+ef71b018
-    sourcerpm: container-selinux-2.229.0-3.module+el8.10.0+24790+ef71b018.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/c/cpp-8.5.0-28.el8_10.x86_64.rpm
+    evr: 2:2.229.0-3.module+el8.10.0+25312+b2692277
+    sourcerpm: container-selinux-2.229.0-3.module+el8.10.0+25312+b2692277.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/c/cpp-8.5.0-31.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 10970260
-    checksum: sha256:0e153612340161c652e8eba68d75599c1782ba0d1fa2b9eace8d3c35b3ef3ad3
+    size: 10928904
+    checksum: sha256:f1d15b9aa9ef6cd9574064ea925f5ae2156ab6e12bc19ff66c3302ba4a68b445
     name: cpp
-    evr: 8.5.0-28.el8_10
-    sourcerpm: gcc-8.5.0-28.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/d/delve-1.26.1-1.module+el8.10.0+24516+40554724.x86_64.rpm
+    evr: 8.5.0-31.el8_10
+    sourcerpm: gcc-8.5.0-31.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/d/delve-1.27.2-1.module+el8.10.0+25591+db9aa48d.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 6008374
-    checksum: sha256:8b47ea06ce7edac6f2e772b85f27f0b57e1e8c8fa20efd2fab7e2ddd44307e05
+    size: 6137602
+    checksum: sha256:7a8ef4b8da708a9c04def84c9f72b93b97462aa2fe2ad0bcd932a9241355cdd0
     name: delve
-    evr: 1.26.1-1.module+el8.10.0+24516+40554724
-    sourcerpm: delve-1.26.1-1.module+el8.10.0+24516+40554724.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/gcc-8.5.0-28.el8_10.x86_64.rpm
+    evr: 1.27.2-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: delve-1.27.2-1.module+el8.10.0+25591+db9aa48d.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/gcc-8.5.0-31.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 24618100
-    checksum: sha256:25020cfa9003bc3905f1224bb15a159d913184917347b0112fc2581363de931f
+    size: 24581684
+    checksum: sha256:707df07bbd4310e3ec6529b9aa50677e22e09986b5671ed07e9aa51f67d6d290
     name: gcc
-    evr: 8.5.0-28.el8_10
-    sourcerpm: gcc-8.5.0-28.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/git-core-2.43.7-1.el8_10.x86_64.rpm
+    evr: 8.5.0-31.el8_10
+    sourcerpm: gcc-8.5.0-31.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/git-core-2.43.7-2.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 11631124
-    checksum: sha256:51124ac7ed4c97b5a62a34a3b5e6139a3012d8fd516d3d56bc83490b19aa6bc9
+    size: 11631680
+    checksum: sha256:10ec3ed650aabdfe396348243092f8c3ce63e7f09c712380a2ffa0ebe3f6543c
     name: git-core
-    evr: 2.43.7-1.el8_10
-    sourcerpm: git-2.43.7-1.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/go-toolset-1.26.7-1.module+el8.10.0+24751+b3673b3e.x86_64.rpm
+    evr: 2.43.7-2.el8_10
+    sourcerpm: git-2.43.7-2.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/go-toolset-1.27.5-1.module+el8.10.0+25591+db9aa48d.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 34478
-    checksum: sha256:904158e6eafc756d9d9dec6d438886675018986cdf3b0f742a3e2792ab7bf304
+    size: 34906
+    checksum: sha256:54fa3a42f3e7fdda414e077281364ec1dba913b6eacd4fa21262edfcdf7464d0
     name: go-toolset
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
-    sourcerpm: golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.x86_64.rpm
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 1598954
-    checksum: sha256:1facd5c9e3f04468fc50fce509a943db93863595ff88405c5f162e535bfec142
+    size: 1611226
+    checksum: sha256:42272c374bee95ac1038c7c003e83cbc1124b44ee00a986c50035817d044dd6c
     name: golang
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
-    sourcerpm: golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/golang-bin-1.26.7-1.module+el8.10.0+24751+b3673b3e.x86_64.rpm
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/golang-bin-1.27.5-1.module+el8.10.0+25591+db9aa48d.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 50536110
-    checksum: sha256:cc6e8e32ace090ded663c45d0ae8ef03cf8b522eb8540de8a4a63c43a15031e8
+    size: 56694758
+    checksum: sha256:909ddbca828d4324ef05d90d8f557c9652a5c68f852850c92854821850346d57
     name: golang-bin
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
-    sourcerpm: golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/golang-race-1.26.7-1.module+el8.10.0+24751+b3673b3e.x86_64.rpm
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/golang-race-1.27.5-1.module+el8.10.0+25591+db9aa48d.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 1329698
-    checksum: sha256:35cc999fc8c46022c69f6a11965c49a4c7874b383de66116bab80fd3cc57ca4c
+    size: 1334682
+    checksum: sha256:4efc117433f579f87b1f18babbf8598cfc1a3644e100c3fb7c6059586ed2f82d
     name: golang-race
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
-    sourcerpm: golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/golang-src-1.26.7-1.module+el8.10.0+24751+b3673b3e.noarch.rpm
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/g/golang-src-1.27.5-1.module+el8.10.0+25591+db9aa48d.noarch.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 12834758
-    checksum: sha256:a2ce940a9a129502c824e33cd9e67e2b5c0551fe38dbdd40d1acb3019f32a1e1
+    size: 13659802
+    checksum: sha256:f0b4e8a3873c4fd38ec8e92f6828ae494cab9e59874fb6dac148c8f0fc1c4744
     name: golang-src
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
-    sourcerpm: golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
+    sourcerpm: golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/Packages/i/isl-0.16.1-6.el8.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
     size: 861300
@@ -817,13 +817,13 @@ arches:
     name: diffutils
     evr: 3.6-6.el8
     sourcerpm: diffutils-3.6-6.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/e/expat-2.5.0-2.el8_10.2.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/e/expat-2.5.0-12.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 135912
-    checksum: sha256:35e7fc8af74994191413441d3b8d392f2366746c316a13e1f8f31e86a0c314be
+    size: 139364
+    checksum: sha256:7ff2ddaeca4d2a26e6f0d9020a55149ffeeb54e58945b82233a07230ee675601
     name: expat
-    evr: 2.5.0-2.el8_10.2
-    sourcerpm: expat-2.5.0-2.el8_10.2.src.rpm
+    evr: 2.5.0-12.el8_10
+    sourcerpm: expat-2.5.0-12.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/f/findutils-4.6.0-24.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 538912
@@ -831,20 +831,20 @@ arches:
     name: findutils
     evr: 1:4.6.0-24.el8_10
     sourcerpm: findutils-4.6.0-24.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-devel-2.28-251.el8_10.40.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-devel-2.28-251.el8_10.55.1.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 93076
-    checksum: sha256:6e951952aa437cc9f103d38d247a6fe358deb1902380bdf4de1f46aa4c69821e
+    size: 90580
+    checksum: sha256:6b798c1431fba7bd6a0ee474ac4b5c8c9542a0becd2a66976c6c0533e25e3191
     name: glibc-devel
-    evr: 2.28-251.el8_10.40
-    sourcerpm: glibc-2.28-251.el8_10.40.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-headers-2.28-251.el8_10.40.x86_64.rpm
+    evr: 2.28-251.el8_10.55.1
+    sourcerpm: glibc-2.28-251.el8_10.55.1.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-headers-2.28-251.el8_10.55.1.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 507840
-    checksum: sha256:188477bbd4003a9a44e52232048be5ed454cb1681ac67aa762fd5f74804b7ddb
+    size: 510164
+    checksum: sha256:364454547f7c451d649a8ae326fcd8894d4e93fb3f344602e210406c90fac016
     name: glibc-headers
-    evr: 2.28-251.el8_10.40
-    sourcerpm: glibc-2.28-251.el8_10.40.src.rpm
+    evr: 2.28-251.el8_10.55.1
+    sourcerpm: glibc-2.28-251.el8_10.55.1.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/gzip-1.9-15.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 170288
@@ -852,13 +852,13 @@ arches:
     name: gzip
     evr: 1.9-15.el8_10
     sourcerpm: gzip-1.9-15.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/kernel-headers-4.18.0-553.168.1.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/kernel-headers-4.18.0-553.200.1.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 12558720
-    checksum: sha256:4ecf453c426c917b6c8f3b58b417e3015dd2229b8cb3eb5176682c8dae97c7d0
+    size: 12632996
+    checksum: sha256:835622c9afa873f2ffe464dd99f58e205e54755968c82fb32d80c83d112049af
     name: kernel-headers
-    evr: 4.18.0-553.168.1.el8_10
-    sourcerpm: kernel-4.18.0-553.168.1.el8_10.src.rpm
+    evr: 4.18.0-553.200.1.el8_10
+    sourcerpm: kernel-4.18.0-553.200.1.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/keyutils-libs-devel-1.5.10-9.el8.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 49216
@@ -866,13 +866,13 @@ arches:
     name: keyutils-libs-devel
     evr: 1.5.10-9.el8
     sourcerpm: keyutils-1.5.10-9.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/krb5-devel-1.18.2-34.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/krb5-devel-1.18.2-34.el8_10.1.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 575840
-    checksum: sha256:2337d4bc35fd17bd53af7bb845b02ba7b06c0e403f5790bc61bd790332228bc8
+    size: 579608
+    checksum: sha256:ea0eb2569b6dd0885c6a23454ffcbce8b02edbd1fd46e2f4cb0c73afee0df433
     name: krb5-devel
-    evr: 1.18.2-34.el8_10
-    sourcerpm: krb5-1.18.2-34.el8_10.src.rpm
+    evr: 1.18.2-34.el8_10.1
+    sourcerpm: krb5-1.18.2-34.el8_10.1.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/l/less-530-3.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 168216
@@ -894,27 +894,27 @@ arches:
     name: libedit
     evr: 3.1-23.20170329cvs.el8
     sourcerpm: libedit-3.1-23.20170329cvs.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/l/libfdisk-2.32.1-48.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/l/libfdisk-2.32.1-50.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 259376
-    checksum: sha256:59733655dc4a424ab2314895e5c2f7e274180bb092b65167cbf23e5634662a0a
+    size: 260444
+    checksum: sha256:56632cba87b189c418fc4ec89f6d5606eb34d1308cdbcded0c5216236f34c7d1
     name: libfdisk
-    evr: 2.32.1-48.el8_10
-    sourcerpm: util-linux-2.32.1-48.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/l/libgomp-8.5.0-28.el8_10.x86_64.rpm
+    evr: 2.32.1-50.el8_10
+    sourcerpm: util-linux-2.32.1-50.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/l/libgomp-8.5.0-31.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 213900
-    checksum: sha256:1ec29eef5987da5a17e2f11dc7a5014e3b804801078ef67142ce6b4f06e93748
+    size: 213020
+    checksum: sha256:2814b0205c3a253fd635689673781959753b26b9cb6304aa9d87b4b62fded635
     name: libgomp
-    evr: 8.5.0-28.el8_10
-    sourcerpm: gcc-8.5.0-28.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/l/libkadm5-1.18.2-34.el8_10.x86_64.rpm
+    evr: 8.5.0-31.el8_10
+    sourcerpm: gcc-8.5.0-31.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/l/libkadm5-1.18.2-34.el8_10.1.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 192852
-    checksum: sha256:0a22031ce4ffa7c44cddbafca83ecd658395cecc7888a75716b284e871e906ba
+    size: 196596
+    checksum: sha256:7b9ad750d76a599023b6a6b49abfd2fc1f9fc4ea87d3a1f71f23ab1d3c63c6e3
     name: libkadm5
-    evr: 1.18.2-34.el8_10
-    sourcerpm: krb5-1.18.2-34.el8_10.src.rpm
+    evr: 1.18.2-34.el8_10.1
+    sourcerpm: krb5-1.18.2-34.el8_10.1.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/l/libnsl2-1.2.0-2.20180605git4a062cf.el8.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 59120
@@ -999,27 +999,27 @@ arches:
     name: make
     evr: 1:4.2.1-11.el8
     sourcerpm: make-4.2.1-11.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/o/openssh-8.0p1-33.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/o/openssh-8.0p1-35.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 514916
-    checksum: sha256:a25164c726d994cd6274e14cb8c37570461d90e620a1dcbee70875e6ca40b808
+    size: 542592
+    checksum: sha256:0184824db87fa431c2a63b74533e41cc8961b145058699a61b8590c1c24a892b
     name: openssh
-    evr: 8.0p1-33.el8_10
-    sourcerpm: openssh-8.0p1-33.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/o/openssh-clients-8.0p1-33.el8_10.x86_64.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/o/openssh-clients-8.0p1-35.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 717464
-    checksum: sha256:2c7409eea54690e2403f40baf035be50459a6a4cea5317cb0d47084118ebe9d9
+    size: 692120
+    checksum: sha256:24a95dc26661c43af35be8878995125c350a00c981a3c03e9710bcdaeb8e349b
     name: openssh-clients
-    evr: 8.0p1-33.el8_10
-    sourcerpm: openssh-8.0p1-33.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/o/openssl-devel-1.1.1k-17.el8_6.x86_64.rpm
+    evr: 8.0p1-35.el8_10
+    sourcerpm: openssh-8.0p1-35.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/o/openssl-devel-1.1.1k-19.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 2439548
-    checksum: sha256:a00348f97f6cf63944fe4f0ac1c2e4cadfebd9cb14fe3cec97ae52940f96c4b2
+    size: 2440168
+    checksum: sha256:398f13017617bc4b62866d8617c6acfe576d58bea15fa3278a0aabcaab7ea08e
     name: openssl-devel
-    evr: 1:1.1.1k-17.el8_6
-    sourcerpm: openssl-1.1.1k-17.el8_6.src.rpm
+    evr: 1:1.1.1k-19.el8_10
+    sourcerpm: openssl-1.1.1k-19.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/p/pam-1.3.1-40.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 767072
@@ -1027,27 +1027,27 @@ arches:
     name: pam
     evr: 1.3.1-40.el8_10
     sourcerpm: pam-1.3.1-40.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/p/pcre2-devel-10.32-3.el8_6.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/p/pcre2-devel-10.32-4.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 619372
-    checksum: sha256:48df73d35b1c572e8f8cf9d7318a299ff007776bb5e1677447386b4dcb0e802e
+    size: 618504
+    checksum: sha256:219ea04ee56bff92f7db21d4046ece0e4a6f52aa28d8d96bc1db0cf07bd9aec6
     name: pcre2-devel
-    evr: 10.32-3.el8_6
-    sourcerpm: pcre2-10.32-3.el8_6.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/p/pcre2-utf16-10.32-3.el8_6.x86_64.rpm
+    evr: 10.32-4.el8_10
+    sourcerpm: pcre2-10.32-4.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/p/pcre2-utf16-10.32-4.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 234504
-    checksum: sha256:91df207ab87117b29695ad94eccaa1fab29dad76e6ea459647b16ece6d4aad08
+    size: 234008
+    checksum: sha256:0fd8826d8da0dbf0dbb56cee8959f62b8d65bd30f2754b0d4ba439aedd8e5d3d
     name: pcre2-utf16
-    evr: 10.32-3.el8_6
-    sourcerpm: pcre2-10.32-3.el8_6.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/p/pcre2-utf32-10.32-3.el8_6.x86_64.rpm
+    evr: 10.32-4.el8_10
+    sourcerpm: pcre2-10.32-4.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/p/pcre2-utf32-10.32-4.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 225776
-    checksum: sha256:81ca26b980903a64de28fc8ef49383e60a907aa8f573fac8788279b479480de7
+    size: 225316
+    checksum: sha256:f69538ab4e51af4fb5827636ff0fe9ef856c2b26fe5885d9316dcd96bcce8311
     name: pcre2-utf32
-    evr: 10.32-3.el8_6
-    sourcerpm: pcre2-10.32-3.el8_6.src.rpm
+    evr: 10.32-4.el8_10
+    sourcerpm: pcre2-10.32-4.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/p/pkgconf-1.4.2-1.el8.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 38956
@@ -1076,13 +1076,13 @@ arches:
     name: policycoreutils
     evr: 2.9-26.el8_10
     sourcerpm: policycoreutils-2.9-26.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/r/rpm-plugin-selinux-4.14.3-32.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/r/rpm-plugin-selinux-4.14.3-36.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 80456
-    checksum: sha256:4f7425bec662d9d6d7e9b75892e218bed1d5b65ebd1de44cbc6766d698b4b303
+    size: 79960
+    checksum: sha256:e076a36d923ba6f24f9bf29d1750daf3bb7d3d8c6d2a512ed884e0e9d25640d0
     name: rpm-plugin-selinux
-    evr: 4.14.3-32.el8_10
-    sourcerpm: rpm-4.14.3-32.el8_10.src.rpm
+    evr: 4.14.3-36.el8_10
+    sourcerpm: rpm-4.14.3-36.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/s/selinux-policy-3.14.3-139.el8_10.2.noarch.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 684816
@@ -1104,13 +1104,13 @@ arches:
     name: shadow-utils
     evr: 2:4.6-23.el8_10
     sourcerpm: shadow-utils-4.6-23.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/u/util-linux-2.32.1-48.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/u/util-linux-2.32.1-50.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 2597936
-    checksum: sha256:16f51c38ab76c0a1bfb1c9da94d48946a48d94367096ef855343db11574f5aca
+    size: 2616276
+    checksum: sha256:18aabdec071be4b176c83612e13ea40eb2b783d511f27bc900524eeabc718ee1
     name: util-linux
-    evr: 2.32.1-48.el8_10
-    sourcerpm: util-linux-2.32.1-48.el8_10.src.rpm
+    evr: 2.32.1-50.el8_10
+    sourcerpm: util-linux-2.32.1-50.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/z/zlib-devel-1.2.11-25.el8.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 59988
@@ -1119,30 +1119,30 @@ arches:
     evr: 1.2.11-25.el8
     sourcerpm: zlib-1.2.11-25.el8.src.rpm
   source:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/source/SRPMS/Packages/c/container-selinux-2.229.0-3.module+el8.10.0+24790+ef71b018.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/source/SRPMS/Packages/c/container-selinux-2.229.0-3.module+el8.10.0+25312+b2692277.src.rpm
     repoid: rhel-8-for-x86_64-appstream-source-rpms
-    size: 68499
-    checksum: sha256:f01c9c9797f71f9030ef17b04d34967027cf8c9fe3db59a5effcef8ebb226159
+    size: 68504
+    checksum: sha256:717252688ca0ef996386382e2a68c69b4fa7437034d8ac21b448d2f5488eb376
     name: container-selinux
-    evr: 2:2.229.0-3.module+el8.10.0+24790+ef71b018
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/source/SRPMS/Packages/d/delve-1.26.1-1.module+el8.10.0+24516+40554724.src.rpm
+    evr: 2:2.229.0-3.module+el8.10.0+25312+b2692277
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/source/SRPMS/Packages/d/delve-1.27.2-1.module+el8.10.0+25591+db9aa48d.src.rpm
     repoid: rhel-8-for-x86_64-appstream-source-rpms
-    size: 9533776
-    checksum: sha256:50a19476849aa687d946f7f9f8f6610cdad6881beaabd2aea685b31c301b14dd
+    size: 9557217
+    checksum: sha256:ee0480f8cfa95130d316cffd0310504d78325843301967f774c6b1b5b306f65f
     name: delve
-    evr: 1.26.1-1.module+el8.10.0+24516+40554724
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/source/SRPMS/Packages/g/git-2.43.7-1.el8_10.src.rpm
+    evr: 1.27.2-1.module+el8.10.0+25591+db9aa48d
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/source/SRPMS/Packages/g/git-2.43.7-2.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-appstream-source-rpms
-    size: 7499245
-    checksum: sha256:8fe83f047e58c61e0e1bc807de211bbd62e24f5023cc6a0c63b01dca8b904bfe
+    size: 7511890
+    checksum: sha256:0b9d8a3b7dd7d9f54356c0854ada640021273c1d89ca4d4780154246f0b9f7e8
     name: git
-    evr: 2.43.7-1.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/source/SRPMS/Packages/g/golang-1.26.7-1.module+el8.10.0+24751+b3673b3e.src.rpm
+    evr: 2.43.7-2.el8_10
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/source/SRPMS/Packages/g/golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm
     repoid: rhel-8-for-x86_64-appstream-source-rpms
-    size: 36552656
-    checksum: sha256:6855bba63a52ca6ad66426984ef193586d61dff67239824015ef8e7939af7569
+    size: 37668046
+    checksum: sha256:c180810d09906d23d244c2ba16fdf03102566ca488049e26c6dfd88dab1d3ca4
     name: golang
-    evr: 1.26.7-1.module+el8.10.0+24751+b3673b3e
+    evr: 1.27.5-1.module+el8.10.0+25591+db9aa48d
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/source/SRPMS/Packages/i/isl-0.16.1-6.el8.src.rpm
     repoid: rhel-8-for-x86_64-appstream-source-rpms
     size: 2707870
@@ -1179,54 +1179,54 @@ arches:
     checksum: sha256:7adebb4cf95886f8dc9cdfa518378ba4609a2f9800782b8330ca5ddf4409d3bf
     name: e2fsprogs
     evr: 1.45.6-7.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/e/expat-2.5.0-2.el8_10.2.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/e/expat-2.5.0-12.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
-    size: 8405591
-    checksum: sha256:6106289da428ef730782c5a7c554b712190fee0c7300e2217d4b7f633dc01ea3
+    size: 8436875
+    checksum: sha256:1be0bd12487530f614bae1fcc80c9f520ee478a741e3f4cc01c8d1044232ad4b
     name: expat
-    evr: 2.5.0-2.el8_10.2
+    evr: 2.5.0-12.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/f/findutils-4.6.0-24.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
     size: 3832656
     checksum: sha256:4ee9287c4f007ef160f3e2f61ddd3d6ff75dfa82ab99ba27f5c6ca673d97d529
     name: findutils
     evr: 1:4.6.0-24.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/g/gcc-8.5.0-28.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/g/gcc-8.5.0-31.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
-    size: 65716029
-    checksum: sha256:1e81087ab2f1f3435e106d747529d2a178e33a285722662fa89c56a37f471489
+    size: 65726386
+    checksum: sha256:e029c71f5313dff3d7e310c0c0c2dd3207850fa8d3b95f19974e98db2056d6d0
     name: gcc
-    evr: 8.5.0-28.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/g/glibc-2.28-251.el8_10.40.src.rpm
+    evr: 8.5.0-31.el8_10
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/g/glibc-2.28-251.el8_10.55.1.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
-    size: 18606300
-    checksum: sha256:2ee88a75258a091820490a31ab9b2a706098dcb44a606b709bcaba6bc71da250
+    size: 18702596
+    checksum: sha256:3a0744697e739356d5cf5c4f15f0be87a6c9a4799b025266828bff2a24e45079
     name: glibc
-    evr: 2.28-251.el8_10.40
+    evr: 2.28-251.el8_10.55.1
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/g/gzip-1.9-15.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
     size: 823290
     checksum: sha256:bdedfe9847d7f7b7f4257eec5bd06431aabe46c8754c45ffaef01a8118f50d0f
     name: gzip
     evr: 1.9-15.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/k/kernel-4.18.0-553.168.1.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/k/kernel-4.18.0-553.200.1.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
-    size: 138891071
-    checksum: sha256:cbde4dac57ef24a5d70359e6f86d8c539e49631d76bad3b8daf9d64cf36f380f
+    size: 139023801
+    checksum: sha256:3c1a82f3d720bc5f1548eaa66b2bcd4d19dcaf2d896dc9875dcc43b654cea214
     name: kernel
-    evr: 4.18.0-553.168.1.el8_10
+    evr: 4.18.0-553.200.1.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/k/keyutils-1.5.10-9.el8.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
     size: 103686
     checksum: sha256:8b3c331a0500880d8cd6e5ccdcb7e6600e5be5fbfe4a7a203b4acc0dbe09a562
     name: keyutils
     evr: 1.5.10-9.el8
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/k/krb5-1.18.2-34.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/k/krb5-1.18.2-34.el8_10.1.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
-    size: 10405584
-    checksum: sha256:cc9462f847f21a7a8081cbb743031b43654fea48e3c8c2872b1e720256f3db95
+    size: 10490724
+    checksum: sha256:a268c5950fb943d937d7b95ef0388e4ef854f869d727d8facf889f7d745bc9a9
     name: krb5
-    evr: 1.18.2-34.el8_10
+    evr: 1.18.2-34.el8_10.1
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/l/less-530-3.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
     size: 381600
@@ -1299,30 +1299,30 @@ arches:
     checksum: sha256:19a4dbbf35f5ea28cfc2fd3f43ab01093f456804d1f94364121c025155f01112
     name: make
     evr: 1:4.2.1-11.el8
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/o/openssh-8.0p1-33.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/o/openssh-8.0p1-35.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
-    size: 3043851
-    checksum: sha256:eaab1b258dd5874358f139fcafe0db58f7f1c368c285761117f8044e67d362e1
+    size: 3053291
+    checksum: sha256:63f1c5496a8214e758983a331c86e9a7b9b61ab662ec313a363ee6f96df816e9
     name: openssh
-    evr: 8.0p1-33.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/o/openssl-1.1.1k-17.el8_6.src.rpm
+    evr: 8.0p1-35.el8_10
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/o/openssl-1.1.1k-19.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
-    size: 7754886
-    checksum: sha256:a7c7c944978492dd300bf769d4d46499f0fe56eb3388c13b2b6e63615d406bca
+    size: 7771841
+    checksum: sha256:cdd55eb980ce6de823d496965ef54429fec3236ea79ccf403803b7ebb12b6fc3
     name: openssl
-    evr: 1:1.1.1k-17.el8_6
+    evr: 1:1.1.1k-19.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/p/pam-1.3.1-40.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
     size: 1188367
     checksum: sha256:12014df1a87e880181ef41789e041bdd398fc00b1a4d8de3ce713297ab189355
     name: pam
     evr: 1.3.1-40.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/p/pcre2-10.32-3.el8_6.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/p/pcre2-10.32-4.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
-    size: 1671843
-    checksum: sha256:bd60f4e4bf7bbadef2ff329112b5267da38a271af3c88fe53c57499c402c6670
+    size: 1676118
+    checksum: sha256:3648b77dcf08f741bb74d73caf7126e47748e33d21a5b8053592fc07a2618cf2
     name: pcre2
-    evr: 10.32-3.el8_6
+    evr: 10.32-4.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/p/pkgconf-1.4.2-1.el8.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
     size: 300577
@@ -1335,12 +1335,12 @@ arches:
     checksum: sha256:c3fa01ec896e6e30d1a27244a0c0dfab3ea733cfc2c519698899cf1c0dfda03f
     name: policycoreutils
     evr: 2.9-26.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/r/rpm-4.14.3-32.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/r/rpm-4.14.3-36.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
-    size: 5269921
-    checksum: sha256:b43436849f8b9fa3dfe8e42e87e814906f0cae191f9d159ea24ec9732d379d58
+    size: 5286201
+    checksum: sha256:18cb55260b6d5c2ca12f1033a9ca6a75bdb74e75a4c19b66a873aa06ac667add
     name: rpm
-    evr: 4.14.3-32.el8_10
+    evr: 4.14.3-36.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/s/selinux-policy-3.14.3-139.el8_10.2.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
     size: 1934514
@@ -1353,12 +1353,12 @@ arches:
     checksum: sha256:1f73218c7981d0fe5008adfb4b8460626ba2dfe43c4075f50045c48f8d9e30cd
     name: shadow-utils
     evr: 2:4.6-23.el8_10
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/u/util-linux-2.32.1-48.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/u/util-linux-2.32.1-50.el8_10.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
-    size: 4820524
-    checksum: sha256:c3ef99808b2afcaf8a5cf2dfef379980779bc1bee42688006fa22b5806b3471d
+    size: 4837835
+    checksum: sha256:98a6ca05944c3c98573b644a6a14edaac4c677ed55f4cc5fbaeb28bd031bdd89
     name: util-linux
-    evr: 2.32.1-48.el8_10
+    evr: 2.32.1-50.el8_10
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/source/SRPMS/Packages/z/zlib-1.2.11-25.el8.src.rpm
     repoid: rhel-8-for-x86_64-baseos-source-rpms
     size: 565905
@@ -1366,7 +1366,7 @@ arches:
     name: zlib
     evr: 1.2.11-25.el8
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/repodata/eab8f69dc401cc61c9b3832e33cdbfaeb2813a6bce4ea7facd11d01053027104-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/repodata/b35109491b3e78a0455e7468a119ec4d26577a786b5be1ce1244b3dde5cbe320-modules.yaml.gz
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 864452
-    checksum: sha256:eab8f69dc401cc61c9b3832e33cdbfaeb2813a6bce4ea7facd11d01053027104
+    size: 913984
+    checksum: sha256:b35109491b3e78a0455e7468a119ec4d26577a786b5be1ce1244b3dde5cbe320
